@@ -7,5 +7,23 @@
     "bio": "I study how robots use visual information to locate and grasp objects in clutter. I earned my PhD in Computer Science at Örebro University, Sweden, and supervise undergraduate research in computer vision and robotics.",
     "website": "https://hoangcuongbk80.github.io/",
     "scholar": "https://scholar.google.com/citations?user=OBZVQ48AAAAJ&hl=en"
+  },
+  {
+    "id": "anh-nhat-nguyen",
+    "group": "Lab Leaders",
+    "name": "Anh-Nhat Nguyen, D.Eng.",
+    "role": "Lecturer, FPT University",
+    "bio": "Anh-Nhat Nguyen works on computer vision and 3D image processing. His research includes detecting surface defects in industrial parts from 3D point clouds and identifying where a robot can grasp an object from a single camera image.",
+    "website": "https://www.researchgate.net/profile/Anh-Nhat-Nguyen",
+    "scholar": ""
+  },
+  {
+    "id": "bao-long-tran",
+    "group": "Lab Leaders",
+    "name": "Bao-Long Tran",
+    "role": "PhD Student, Linköping University, Sweden",
+    "bio": "Bao-Long Tran studies how to reconstruct 3D scenes from images taken at different viewpoints. His work includes estimating camera parameters from matching points across images. He also studies generative models for 3D vision.",
+    "website": "https://liu.se/en/employee/baotr13",
+    "scholar": ""
   }
 ]

@@ -20,7 +20,7 @@ Gửi https://fptu-pai-lab.github.io/#update cho thành viên mới. Với thàn
 
 ## Nội dung
 
-- index.html chứa các hướng nghiên cứu, dự án, công bố chọn lọc và liên hệ. Thay ảnh dự án trong assets, giữ nguyên chữ hoa của .PNG.
+- index.html chứa dự án, công bố chọn lọc và liên hệ. Thay ảnh dự án trong assets, giữ nguyên chữ hoa của .PNG.
 - people.js hiển thị danh bạ và tạo yêu cầu GitHub. Khi chuyển repo, thay URL đích trong tệp này.
 - assets/mark.svg là logo đề xuất. papers.js chứa dữ liệu công bố, bộ lọc và mã xuất BibTeX.
 - Hồ sơ ban đầu dựa trên CV tháng 7/2026, [trang cá nhân](https://hoangcuongbk80.github.io/) và [luận án](https://oru.diva-portal.org/smash/get/diva2%3A1605796/FULLTEXT01.pdf). Hai sơ đồ human2robot do lab cung cấp. Kiểm tra quyền công bố ảnh trước khi đưa lên repo công khai. Không đưa CV gốc vào repo.

@@ -96,7 +96,11 @@ function start(members){
    add(item,'strong',m.role)
    add(item,'p',m.bio)
    for(const key of ['website','scholar']){
-    if(m[key]?.startsWith('https://'))add(item,'a',key==='website'?'Website ↗':'Google Scholar ↗').href=m[key]
+    if(!m[key]?.startsWith('https://'))continue
+    let label=key==='scholar'?'Google Scholar':'Website'
+    if(m[key].startsWith('https://www.researchgate.net/profile/'))label='ResearchGate'
+    if(m[key].startsWith('https://liu.se/en/employee/'))label='University profile'
+    add(item,'a',label+' ↗').href=m[key]
    }
    add(item,'a','Update profile').href='#update/'+m.id
   }

@@ -2,7 +2,7 @@
 
 Thầy Dinh-Cuong Hoang đã chọn B (Modern Academic). Website tiếng Anh dùng nền sáng, chữ navy, điểm nhấn cam FPT và hình nghiên cứu lớn. Slogan đề xuất “Bridging Intelligence and the Physical World”. Logo SVG là bản đề xuất.
 
-Menu gồm Home, People, Research, Publications, Projects, News, Join Us, Contact. Giữ sáu hướng đã thống nhất ở mục Research trong index.html. Phân biệt hướng nghiên cứu với kết quả đã công bố.
+Menu gồm Home, People, Publications, Projects, News, Join Us, Contact. Đã bỏ phần Questions we study. Nút Explore projects dẫn đến dự án sinh viên.
 
 Dùng Lab Leaders cho nhiều giảng viên ngang vai trò. Các nhóm còn lại gồm Researchers, Current Students, Alumni. Thành viên tự gửi thay đổi qua link. Quy trình GitHub Issue và duyệt trước khi merge là phương án demo. Chưa xác nhận cấu hình GitHub Pages, chưa triển khai hay kiểm thử trên GitHub.
 
