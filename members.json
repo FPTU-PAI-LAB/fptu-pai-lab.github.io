@@ -2,9 +2,9 @@
   {
     "id": "dinh-cuong-hoang",
     "group": "Lab Leaders",
-    "name": "Dinh-Cuong Hoang, PhD",
+    "name": "Hoàng Đình Cường",
     "role": "Lecturer & Researcher, FPT University",
-    "bio": "Dinh-Cuong Hoang studies how robots use vision to locate and grasp objects in clutter. He earned his PhD in Computer Science at Örebro University, Sweden, and supervises undergraduate research in computer vision and robotics.",
+    "bio": "Hoàng Đình Cường studies how robots use vision to locate and grasp objects in clutter. He earned his PhD in Computer Science at Örebro University, Sweden, and supervises undergraduate research in computer vision and robotics.",
     "website": "https://hoangcuongbk80.github.io/",
     "scholar": "https://scholar.google.com/citations?user=OBZVQ48AAAAJ&hl=en",
     "photo": "assets/portraits/dinh-cuong-hoang.jpg"
@@ -12,9 +12,9 @@
   {
     "id": "anh-nhat-nguyen",
     "group": "Lab Leaders",
-    "name": "Anh-Nhat Nguyen, D.Eng.",
+    "name": "Nguyễn Anh Nhật",
     "role": "Lecturer, FPT University",
-    "bio": "Anh-Nhat Nguyen works on computer vision and 3D image processing. His research includes detecting surface defects in industrial parts from 3D point clouds and identifying where a robot can grasp an object from a single camera image.",
+    "bio": "Nguyễn Anh Nhật works on computer vision and 3D image processing. His research includes detecting surface defects in industrial parts from 3D point clouds and identifying where a robot can grasp an object from a single camera image.",
     "website": "https://www.researchgate.net/profile/Anh-Nhat-Nguyen",
     "scholar": "",
     "photo": "assets/portraits/anh-nhat-nguyen.jpg"
@@ -22,11 +22,143 @@
   {
     "id": "bao-long-tran",
     "group": "Lab Leaders",
-    "name": "Bao-Long Tran",
+    "name": "Trần Bảo Long",
     "role": "PhD Student, Linköping University, Sweden",
-    "bio": "Bao-Long Tran studies how to reconstruct 3D scenes from images taken at different viewpoints. His work includes estimating camera parameters from matching points across images. He also studies generative models for 3D vision.",
+    "bio": "Trần Bảo Long studies how to reconstruct 3D scenes from images taken at different viewpoints. His work includes estimating camera parameters from matching points across images. He also studies generative models for 3D vision.",
     "website": "https://liu.se/en/employee/baotr13",
     "scholar": "",
     "photo": "assets/portraits/bao-long-tran.jpg"
+  },
+  {
+    "id": "bui-minh-tuan-dat",
+    "group": "Current Students",
+    "name": "Bùi Minh Tuấn Đạt",
+    "role": "Artificial Intelligence · FPT University",
+    "photo": "assets/portraits/students/bui-minh-tuan-dat.webp"
+  },
+  {
+    "id": "dang-quoc-minh",
+    "group": "Current Students",
+    "name": "Đăng Quốc Minh",
+    "role": "Artificial Intelligence · FPT University",
+    "photo": "assets/portraits/students/dang-quoc-minh.webp"
+  },
+  {
+    "id": "duong-hoang-nam",
+    "group": "Current Students",
+    "name": "Dương Hoàng Nam",
+    "role": "Artificial Intelligence · FPT University"
+  },
+  {
+    "id": "duong-ngoc-anh",
+    "group": "Current Students",
+    "name": "Dương Ngọc Anh",
+    "role": "Artificial Intelligence · FPT University",
+    "photo": "assets/portraits/students/duong-ngoc-anh.webp"
+  },
+  {
+    "id": "duong-van-khanh",
+    "group": "Current Students",
+    "name": "Dương Văn Khánh",
+    "role": "Artificial Intelligence · FPT University",
+    "photo": "assets/portraits/students/duong-van-khanh.webp"
+  },
+  {
+    "id": "giap-van-khanh",
+    "group": "Current Students",
+    "name": "Giáp Văn Khánh",
+    "role": "Artificial Intelligence · FPT University",
+    "photo": "assets/portraits/students/giap-van-khanh.webp"
+  },
+  {
+    "id": "ho-minh-hieu",
+    "group": "Current Students",
+    "name": "Hồ Minh Hiếu",
+    "role": "Artificial Intelligence · FPT University",
+    "photo": "assets/portraits/students/ho-minh-hieu.webp"
+  },
+  {
+    "id": "nguyen-binh-thanh",
+    "group": "Current Students",
+    "name": "Nguyễn Bình Thành",
+    "role": "Artificial Intelligence · FPT University",
+    "photo": "assets/portraits/students/nguyen-binh-thanh.webp"
+  },
+  {
+    "id": "nguyen-dinh-an",
+    "group": "Current Students",
+    "name": "Nguyễn Đình An",
+    "role": "Artificial Intelligence · FPT University",
+    "photo": "assets/portraits/students/nguyen-dinh-an.webp"
+  },
+  {
+    "id": "nguyen-hai-dang",
+    "group": "Current Students",
+    "name": "Nguyễn Hải Đăng",
+    "role": "Artificial Intelligence · FPT University",
+    "photo": "assets/portraits/students/nguyen-hai-dang.webp"
+  },
+  {
+    "id": "nguyen-hoang-tung",
+    "group": "Current Students",
+    "name": "Nguyễn Hoàng Tùng",
+    "role": "Artificial Intelligence · FPT University",
+    "photo": "assets/portraits/students/nguyen-hoang-tung.webp"
+  },
+  {
+    "id": "nguyen-manh-hung",
+    "group": "Current Students",
+    "name": "Nguyễn Mạnh Hùng",
+    "role": "Artificial Intelligence · FPT University",
+    "photo": "assets/portraits/students/nguyen-manh-hung.webp"
+  },
+  {
+    "id": "nguyen-the-anh",
+    "group": "Current Students",
+    "name": "Nguyễn Thế Anh",
+    "role": "Artificial Intelligence · FPT University",
+    "photo": "assets/portraits/students/nguyen-the-anh.webp"
+  },
+  {
+    "id": "nguyen-viet-hung",
+    "group": "Current Students",
+    "name": "Nguyễn Việt Hùng",
+    "role": "Artificial Intelligence · FPT University",
+    "photo": "assets/portraits/students/nguyen-viet-hung.webp"
+  },
+  {
+    "id": "nguyen-yen-nhi",
+    "group": "Current Students",
+    "name": "Nguyễn Yến Nhi",
+    "role": "Artificial Intelligence · FPT University",
+    "photo": "assets/portraits/students/nguyen-yen-nhi.webp"
+  },
+  {
+    "id": "pham-duc-cong",
+    "group": "Current Students",
+    "name": "Phạm Đức Công",
+    "role": "Artificial Intelligence · FPT University",
+    "photo": "assets/portraits/students/pham-duc-cong.webp"
+  },
+  {
+    "id": "tran-cong-du",
+    "group": "Current Students",
+    "name": "Trần Công Du",
+    "role": "Artificial Intelligence · FPT University",
+    "photo": "assets/portraits/students/tran-cong-du.webp"
+  },
+  {
+    "id": "tran-minh-dung",
+    "group": "Current Students",
+    "name": "Trần Minh Dũng",
+    "role": "Artificial Intelligence · FPT University",
+    "photo": "assets/portraits/students/tran-minh-dung.webp"
+  },
+  {
+    "id": "trinh-hai-dang",
+    "group": "Current Students",
+    "name": "Trịnh Hải Đăng",
+    "role": "Artificial Intelligence · FPT University",
+    "photo": "assets/portraits/students/trinh-hai-dang.webp"
   }
 ]

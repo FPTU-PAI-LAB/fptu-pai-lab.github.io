@@ -10,7 +10,7 @@ function portrait(parent,name,src){
  const holder=add(parent,'div','')
  holder.className='avatar'
  const fallback=()=>{
-  holder.textContent=name.split(',')[0].trim().split(/\s+/).slice(0,2).map(word=>word[0]).join('').toUpperCase()
+  holder.textContent=name.split(',')[0].trim().split(/\s+/).slice(-2).map(word=>word[0]).join('').toUpperCase()
  }
  if(!src){fallback();return}
  const img=add(holder,'img','')
@@ -23,14 +23,20 @@ function start(members){
  function show(group){
   for(const tab of tabs.children)tab.setAttribute('aria-pressed',tab.textContent===group)
   profiles.classList.toggle('leaders',group==='Lab Leaders')
+  const students=group==='Current Students'
+  profiles.classList.toggle('students',students)
   profiles.replaceChildren()
+  if(students&&members.some(m=>m.group===group)){
+   add(profiles,'p','Our students study Artificial Intelligence at FPT University. At PAI Lab, they explore how robots can use vision to understand their surroundings and interact with physical objects.').className='student-intro'
+  }
   for(const m of members.filter(person=>person.group===group)){
    const card=add(profiles,'article','')
    portrait(card,m.name,m.photo)
    const item=add(card,'div','')
    add(item,'h3',m.name)
    add(item,'strong',m.role)
-   add(item,'p',m.bio)
+   if(m.bio)add(item,'p',m.bio)
+   if(!m.website&&!m.scholar)continue
    const links=add(item,'div','')
    links.className='profile-links'
    for(const key of ['website','scholar']){
