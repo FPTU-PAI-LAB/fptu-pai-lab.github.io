@@ -32,22 +32,3 @@ for(const {year,title,venue,doi} of papers){
  row.append(date,info)
  byId('papers').append(row)
 }
-const menu=byId('menu'),nav=byId('nav')
-menu.onclick=()=>menu.setAttribute('aria-expanded',nav.classList.toggle('open'))
-nav.onclick=()=>{menu.setAttribute('aria-expanded','false');nav.classList.remove('open')}
-const crop=document.querySelector('.crop')
-const stories=document.querySelectorAll('#news .news-story')
-const caption=document.querySelector('figcaption a')
-const captions=['DENSO Factory Hacks 2026','UniGraspNet · IROS 2026','DuFlow · ResFes 2026']
-let slide=0
-function move(step){
- slide=(slide+step+stories.length)%stories.length
- const story=stories[slide]
- const image=story.querySelector('img')
- crop.href=caption.href='#'+story.id
- crop.firstElementChild.src=image.src
- crop.firstElementChild.alt=image.alt
- caption.textContent=(captions[slide]||story.querySelector('h3').textContent)+' ↗'
-}
-byId('prev').onclick=()=>move(-1)
-byId('next').onclick=()=>move(1)

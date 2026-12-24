@@ -16,7 +16,9 @@ Kiểm tra trang qua Live Server trước khi đẩy lên main. Chỉ cấp quy�
 
 ## Nội dung
 
-- index.html chứa dự án, danh sách bài báo và liên hệ. Thay ảnh dự án trong assets, giữ nguyên chữ hoa của .PNG.
+- index.html hiển thị một tin nổi bật trong khối figure.latest. Khi thay tin, cập nhật ảnh, ngày, tiêu đề và cả hai liên kết tới đúng ID trong news.html.
+- news.html chứa toàn bộ tin. Thêm bài mới ở đầu danh sách với ID riêng. videos.html chứa các video YouTube.
+- Khi thay menu, cập nhật cả ba tệp HTML. navigation.js xử lý menu điện thoại và chuyển hướng các liên kết cũ.
 - people.js đọc members.json và hiển thị danh bạ theo nhóm.
 - assets/mark.svg là logo đề xuất. papers.js chứa danh sách bài báo theo năm và liên kết DOI.
 - Hồ sơ ban đầu dựa trên CV tháng 7/2026, [trang cá nhân](https://hoangcuongbk80.github.io/) và [luận án](https://oru.diva-portal.org/smash/get/diva2%3A1605796/FULLTEXT01.pdf). Hai sơ đồ human2robot do lab cung cấp. Kiểm tra quyền công bố ảnh trước khi đưa lên repo công khai. Không đưa CV gốc vào repo.

@@ -2,7 +2,7 @@
 
 Thầy Dinh-Cuong Hoang đã chọn B (Modern Academic). Website tiếng Anh dùng nền sáng, chữ navy, điểm nhấn cam FPT và hình nghiên cứu lớn. Slogan đề xuất “Bridging Intelligence and the Physical World”. Logo SVG là bản đề xuất.
 
-Menu gồm Home, People, Publications, News, Videos, Collaboration, Contact. Đã bỏ phần Questions we study. DENSO đứng đầu trình chiếu trang chủ và Lab news.
+Menu gồm Home, People, Publications, News, Videos, Collaboration, Contact. Đã bỏ phần Questions we study. News và Videos có trang riêng. Trang chủ chỉ hiển thị một tin, hiện là DENSO.
 
 Dùng Lab Leaders cho nhiều giảng viên ngang vai trò. Nhóm Students chỉ hiển thị sinh viên có ảnh chân dung. Chủ website quản lý nội dung trực tiếp trong repo. Khách truy cập chỉ xem danh bạ.
 

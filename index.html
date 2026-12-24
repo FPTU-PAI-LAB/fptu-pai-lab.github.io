@@ -1,82 +1,23 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Physical AI Lab · FPT University</title><link rel="icon" href="assets/mark.svg"><link rel="stylesheet" href="style.css?v=iros13">
-<script defer src="papers.js?v=news14"></script><script defer src="people.js?v=directory7"></script></head>
+<title>Physical AI Lab · FPT University</title><link rel="icon" href="assets/mark.svg"><link rel="stylesheet" href="style.css?v=pages15">
+<script defer src="navigation.js"></script><script defer src="papers.js?v=pages15"></script><script defer src="people.js?v=directory7"></script></head>
 <body id="home"><header><a class="brand" href="#home"><img src="assets/mark.svg" alt="">PAI Lab</a>
 <button id="menu" aria-expanded="false" aria-controls="nav">Menu ☰</button>
-<nav id="nav"><a href="#home">Home</a><a href="#people">People</a><a href="#publications">Publications</a><a href="#news">News</a><a href="#videos">Videos</a><a href="#collaboration">Collaboration</a><a href="#contact">Contact</a></nav></header>
+<nav id="nav"><a href="#home" aria-current="page">Home</a><a href="#people">People</a><a href="#publications">Publications</a><a href="news.html">News</a><a href="videos.html">Videos</a><a href="#collaboration">Collaboration</a><a href="#contact">Contact</a></nav></header>
 <main><div class="intro"><section class="hero"><div><small>FPT University &nbsp; / &nbsp; Vietnam</small>
 <h1>FPTU Physical<br>AI Lab<span>.</span></h1>
 <p>Bridging Intelligence and the Physical World</p>
-<a class="button" href="#people">Meet our team ↓</a> <a href="#news">Lab news ↓</a></div>
-<figure><a href="#handpose-denso-2026" class="crop"><img src="assets/news/handpose-denso-2026.jpg" alt="Team HandPose receiving the First Runner-Up award at DENSO Factory Hacks 2026"></a>
-<figcaption><a href="#handpose-denso-2026">DENSO Factory Hacks 2026 ↗</a><div><button id="prev" aria-label="Previous image">←</button> <button id="next" aria-label="Next image">→</button></div></figcaption></figure></section></div>
+<a class="button" href="#people">Meet our team ↓</a> <a href="news.html">All news ↗</a></div>
+<figure class="latest">
+<a href="news.html#handpose-denso-2026" class="crop" aria-label="Read the DENSO Factory Hacks story"><img src="assets/news/handpose-denso-2026.jpg" alt="Team HandPose receiving the First Runner-Up award at DENSO Factory Hacks 2026"></a>
+<figcaption><div><small>Latest news</small> <time datetime="2026-12-02">2 December 2026</time></div>
+<a href="news.html#handpose-denso-2026">HandPose takes second place at DENSO Factory Hacks 2026 ↗</a></figcaption>
+</figure></section></div>
 <section id="people"><small>People</small><h2>Our Team</h2>
 <div id="tabs"></div><div id="profiles" aria-live="polite">Loading profiles…</div>
 </section>
 
-<section id="news" aria-labelledby="news-heading">
-<h2 id="news-heading">Lab news</h2>
-<article id="handpose-denso-2026" class="news-story">
-<a href="assets/news/handpose-denso-2026.jpg" aria-label="View the full award photo"><img src="assets/news/handpose-denso-2026.jpg" width="2048" height="1365" loading="lazy" alt="Team HandPose on stage receiving the First Runner-Up award at DENSO Factory Hacks 2026"></a>
-<div>
-<time class="story-label" datetime="2026-12-02">2 December 2026</time>
-<h3>HandPose takes second place at DENSO Factory Hacks 2026</h3>
-<p>PAI Lab students <strong>Đăng Quốc Minh</strong> and <strong>Nguyễn Đình An</strong> won the First Runner-Up award alongside teammates Phan Khánh Toàn and Nguyễn Thu Uyên. The competition drew 232 teams.</p>
-<p>For the Humanoid &amp; Robot challenge, the team developed <strong>Human2Robot</strong>. Their system uses video of a factory worker handling a tray to teach a robot how to pick it up, move it and set it down in a new position.</p>
-<div class="story-links"><a href="https://www.canva.com/design/DAHcULdj_Pw/YaBmu9n77xjnjLcoYbmcrg/view?utm_content=DAHcULdj_Pw&amp;utm_campaign=designshare&amp;utm_medium=link2&amp;utm_source=uniquelinks&amp;utlId=h8da7406f5c" target="_blank" rel="noopener">View team slides ↗</a>
-</div>
-</div>
-</article>
-<article id="unigraspnet-iros-2026" class="news-story">
-<div class="grasp-results">
-<a href="assets/news/unigraspnet-figure-5.jpg" target="_blank" rel="noopener" aria-label="View Figure 5 at full size"><img src="assets/news/unigraspnet-figure-5.jpg" alt="Predicted gripper positions over three crowded scenes" width="2596" height="607" loading="lazy"></a>
-<p>Figure 5 from the paper. Green marks high-confidence grasps. Red marks poses rejected because the gripper would collide with something.</p>
-<table>
-<caption>GraspNet-1Billion · Average precision</caption>
-<thead><tr><th scope="col">Method</th><th scope="col">Seen</th><th scope="col">Similar</th><th scope="col">Novel</th></tr></thead>
-<tbody>
-<tr><th scope="row">Gen-Grasp</th><td>66.61%</td><td>65.37%</td><td>36.67%</td></tr>
-<tr><th scope="row">UniGraspNet</th><td>71.10%</td><td>70.49%</td><td>37.46%</td></tr>
-</tbody></table>
-</div>
-<div>
-<div class="story-label">IROS 2026</div>
-<h3>UniGraspNet goes from graduation project to IROS 2026</h3>
-<p>Where should a robot grip an object it has never seen before? <strong>Nguyễn Văn Thiệp</strong> explored this question with his graduation project team at FPT University. He is the first author of the resulting paper at the IEEE/RSJ International Conference on Intelligent Robots and Systems.</p>
-<p>Even an unfamiliar object can have a familiar handle or rim. UniGraspNet learns to recognize these local shapes in 3D scans and proposes where to place the gripper and how to orient it. An optimization step then adjusts the grasp so the fingers can make contact without passing through the object.</p>
-<p>The largest gain over Gen-Grasp came on objects similar to those used in training, where average precision rose by 5.12 percentage points. The model scored lowest on entirely new shapes. The team evaluated predictions on a benchmark and has yet to test them on a physical robot.</p>
-<div class="story-links"><a href="https://doi.org/10.1109/IROS61738.2026.11776972" target="_blank" rel="noopener">Read the IROS paper ↗</a></div>
-</div>
-</article>
-<article id="duflow-resfes-2026" class="news-story">
-<a href="assets/news/duflow-resfes-2026.webp" target="_blank" rel="noopener" aria-label="Open the full-size DuFlow research poster"><img src="assets/news/duflow-resfes-2026.webp" width="1655" height="989" loading="lazy" alt="DuFlow research poster showing the low-light conveyor benchmark, model architecture and experimental results"></a>
-<div>
-<div class="story-label">ResFes 2026</div>
-<h3>PAI Lab students present DuFlow for tracking motion in near darkness</h3>
-<p>How can a camera tell moving coal on a conveyor belt from sensor noise? At ResFes 2026, <strong>Nguyễn Hải Đăng</strong>, <strong>Nguyễn Yến Nhi</strong> and <strong>Nguyễn Việt Hùng</strong> presented <strong>DuFlow</strong>, a method that combines a model of camera noise with depth cues to estimate how pixels move between video frames.</p>
-<p>On 1,000 frame pairs with simulated low light, the team reported 22.98% less disagreement between forward and backward motion estimates compared with SMURF.</p>
-<div class="story-links"><a href="assets/news/duflow-resfes-2026.webp" target="_blank" rel="noopener">View research poster ↗</a></div>
-</div>
-</article>
-
-</section>
-<section id="videos">
-<h2>Videos</h2>
-<div class="video-grid">
-<article>
-<iframe loading="lazy" title="PAI Lab video 1" src="https://www.youtube-nocookie.com/embed/bAdFVLzUHoU" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
-<a href="https://www.youtube.com/watch?v=bAdFVLzUHoU" target="_blank" rel="noopener" aria-label="Watch video 1 on YouTube">Watch on YouTube ↗</a>
-</article>
-<article>
-<iframe loading="lazy" title="PAI Lab video 2" src="https://www.youtube-nocookie.com/embed/4ckeKM5wipc" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
-<a href="https://www.youtube.com/watch?v=4ckeKM5wipc" target="_blank" rel="noopener" aria-label="Watch video 2 on YouTube">Watch on YouTube ↗</a>
-</article>
-<article>
-<iframe loading="lazy" title="PAI Lab video 3" src="https://www.youtube-nocookie.com/embed/oJ6kVJaIKT8" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
-<a href="https://www.youtube.com/watch?v=oJ6kVJaIKT8" target="_blank" rel="noopener" aria-label="Watch video 3 on YouTube">Watch on YouTube ↗</a>
-</article>
-</div></section>
 <section id="collaboration" aria-labelledby="collab-title">
 <h2 id="collab-title">International Collaboration</h2>
 <div class="collab-topics">
