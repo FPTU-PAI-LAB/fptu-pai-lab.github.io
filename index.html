@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Physical AI Lab · FPT University</title><link rel="icon" href="assets/mark.svg"><link rel="stylesheet" href="style.css">
+<script defer src="papers.js"></script><script defer src="people.js"></script></head>
+<body id="home"><header><a class="brand" href="#home"><img src="assets/mark.svg" alt="">PAI Lab</a>
+<button id="menu" aria-expanded="false" aria-controls="nav">Menu ☰</button>
+<nav id="nav"><a href="#home">Home</a><a href="#people">People</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#projects">Projects</a><a href="#news">News</a><a href="#join-us">Join Us</a><a href="#contact">Contact</a></nav></header>
+<main><div class="intro"><section class="hero"><div><small>FPT University &nbsp; / &nbsp; Vietnam</small>
+<h1>FPTU Physical<br>AI Lab<span>.</span></h1>
+<p>Bridging Intelligence and the Physical World</p>
+<a class="button" href="#research">Explore research ↓</a> <a href="#people">Our people ↗</a></div>
+<figure><a href="#projects" class="crop"><img src="assets/human2robot1.PNG" alt="Hand tracking over a tray in the student project"></a>
+<figcaption><a href="#projects">Learning to handle trays ↗</a><div><button id="prev" aria-label="Previous image">←</button> <button id="next" aria-label="Next image">→</button></div></figcaption></figure></section></div>
+<section id="news"><small>Lab news</small><div class="news"><strong>Project update</strong><a href="#projects">Students explore how a robot can learn tray handling from a single RGB camera ↗</a></div></section>
+<section id="research"><small>Research</small><h2>Questions we study</h2>
+<div class="grid"><article><b>01</b><h3>Computer Vision & 3D Perception</h3><p>How can a robot estimate the position and orientation of a partly hidden object from images and depth measurements?</p></article><article><b>02</b><h3>Robotics & Autonomous Systems</h3><p>How can a robot plan safe movements and adjust its path when people or objects move nearby?</p></article><article><b>03</b><h3>Embodied AI</h3><p>How can a robot learn from the way its actions change the world around it?</p></article><article><b>04</b><h3>Vision-Language-Action Models (VLA)</h3><p>How can a robot turn an instruction like “pick up the empty tray” into a sequence of actions using what it sees?</p></article><article><b>05</b><h3>Robotic Manipulation & Grasping</h3><p>Where should a gripper make contact to lift an object without disturbing the objects beside it?</p></article><article><b>06</b><h3>Sim-to-Real & Digital Twins</h3><p>Which differences between a simulated workspace and a real one matter most when transferring a learned skill?</p></article></div></section>
+<section id="projects"><small>Projects &nbsp; / &nbsp; Student research</small><h2>Learning to handle trays</h2>
+<p>Can a single RGB camera teach a robot how to move a tray? Our students are tracking 21 points on each hand and mapping the movements to a robotic hand. The project explores how a flow matching model can use those movements and the surrounding objects to predict the robot’s next actions.</p>
+<div class="figures"><a href="assets/human2robot1.PNG"><img src="assets/human2robot1.PNG" loading="lazy" alt="Camera setup, hand mapping and hand–object tracking">From human hands to robot hands ↗</a>
+<a href="assets/human2robot.PNG"><img src="assets/human2robot.PNG" loading="lazy" alt="Six stages from video capture through robot execution">View the six-step pipeline ↗</a></div>
+<aside><small>Earlier work by a lab member</small><h3>Automated 3D inspection</h3>
+<p>Dinh-Cuong Hoang used a robot to scan surfaces from multiple viewpoints and combine the scans into a single 3D model.</p>
+<a href="https://www.youtube.com/watch?v=bAdFVLzUHoU">Watch demo ↗</a> &nbsp; <a href="https://github.com/hoangcuongbk80/3D-Inspection">Source code ↗</a></aside></section>
+<section id="people"><small>People</small><h2>Our team</h2>
+<div id="tabs"></div><div id="profiles" aria-live="polite">Loading profiles…</div>
+<a href="#update">Add or update a profile ↗</a></section>
+<section id="publications"><small>Publications</small><h2>Selected work by our members</h2>
+<div class="filters"><label>Year<select id="year"></select></label><label>Author<select id="author"></select></label><label>Topic<select id="topic"></select></label></div>
+<div id="papers" aria-live="polite"></div></section>
+<section id="join-us"><small>Join Us</small><h2>Interested in student research?</h2>
+<p>Tell us which research question you would like to explore. Include your degree program, your availability and a brief example of something you have built or studied.</p>
+<a class="button" href="mailto:cuonghd12@fe.edu.vn?subject=PAI%20Lab%20student%20research">Email the lab ↗</a></section>
+</main><footer class="dark" id="contact"><section><small>FPT University &nbsp; / &nbsp; Vietnam</small><h2>Contact the lab</h2><p>For student projects and research collaborations, write to Dinh-Cuong Hoang.</p><a href="mailto:cuonghd12@fe.edu.vn">cuonghd12@fe.edu.vn ↗</a> &nbsp; &nbsp; <a href="#home">Back to top ↑</a></section></footer>
+<dialog id="viewer"><button aria-label="Close image">×</button><img alt="Project diagram"></dialog><dialog id="member"><form><button type="button" id="close" aria-label="Close">×</button><h3>Member profile</h3>
+<p>Only include public information. Review and submit your request on GitHub. A lab maintainer checks it before publication.</p>
+<label>Profile<select id="choose"><option value="">New profile</option></select></label>
+<label>Group<select name="group"></select></label>
+<label>Name<input required name="name" maxlength="70"></label>
+<label>Position and affiliation<input required name="role" maxlength="100"></label>
+<label>Research or current work<textarea required name="bio" maxlength="350"></textarea></label>
+<label>Website (optional)<input type="url" name="website" pattern="https://.+" placeholder="https://" maxlength="180"></label>
+<label>Google Scholar (optional)<input type="url" name="scholar" pattern="https://.+" placeholder="https://" maxlength="180"></label>
+<button class="button">Continue to GitHub ↗</button></form></dialog>
+</body></html>

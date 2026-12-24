@@ -1,0 +1,30 @@
+name: Review member profile
+on:
+  workflow_dispatch:
+    inputs:
+      profile:
+        description: Paste the verified JSON object from a profile request
+        required: true
+        type: string
+permissions:
+  contents: write
+jobs:
+  propose:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate profile
+        env:
+          PROFILE: ${{ inputs.profile }}
+        run: node .github/profile.cjs
+      - name: Prepare review branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          branch="profile-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
+          git switch -c "$branch"
+          git add members.json
+          git commit -m "Update lab directory"
+          git push origin "$branch"
+          echo "[Review changes and create pull request]($GITHUB_SERVER_URL/$GITHUB_REPOSITORY/compare/main...$branch?expand=1)" >> "$GITHUB_STEP_SUMMARY"
