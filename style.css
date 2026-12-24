@@ -75,7 +75,7 @@ h2{font-family:Georgia,serif;font-weight:400}aside{background:#f0f5fa;padding:32
 .story-links{display:flex;flex-wrap:wrap;gap:10px 24px;margin-top:20px}
 @media(max-width:880px){.news-story{grid-template-columns:1fr}}
 
-.news-story+.news-story{margin-top:40px;padding-top:40px;border-top:1px solid #d6dee8}
+#human2robot{margin-top:40px;scroll-margin-top:24px}
 .news-story>a{display:block}
 #duflow-resfes-2026 img{border:1px solid #d6dee8}
 
