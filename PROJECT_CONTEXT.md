@@ -2,7 +2,7 @@
 
 Thầy Dinh-Cuong Hoang đã chọn B (Modern Academic). Website tiếng Anh dùng nền sáng, chữ navy, điểm nhấn cam FPT và hình nghiên cứu lớn. Slogan đề xuất “Bridging Intelligence and the Physical World”. Logo SVG là bản đề xuất.
 
-Menu gồm Home, People, Publications, Projects, News, Contact. Đã bỏ phần Questions we study. Nút Explore projects dẫn đến dự án sinh viên.
+Menu gồm Home, People, Publications, Projects, News, Collaboration, Contact. Đã bỏ phần Questions we study. Nút Explore projects dẫn đến dự án sinh viên.
 
 Dùng Lab Leaders cho nhiều giảng viên ngang vai trò. Nhóm Students chỉ hiển thị sinh viên có ảnh chân dung. Chủ website quản lý nội dung trực tiếp trong repo. Khách truy cập chỉ xem danh bạ.
 
