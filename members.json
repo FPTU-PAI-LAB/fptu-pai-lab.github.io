@@ -26,6 +26,7 @@
     "role": "PhD Student, Linköping University, Sweden",
     "bio": "Bao-Long Tran studies how to reconstruct 3D scenes from images taken at different viewpoints. His work includes estimating camera parameters from matching points across images. He also studies generative models for 3D vision.",
     "website": "https://liu.se/en/employee/baotr13",
-    "scholar": ""
+    "scholar": "",
+    "photo": "assets/portraits/bao-long-tran.jpg"
   }
 ]
