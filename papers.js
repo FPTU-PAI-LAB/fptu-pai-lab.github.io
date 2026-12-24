@@ -36,21 +36,18 @@ const menu=byId('menu'),nav=byId('nav')
 menu.onclick=()=>menu.setAttribute('aria-expanded',nav.classList.toggle('open'))
 nav.onclick=()=>{menu.setAttribute('aria-expanded','false');nav.classList.remove('open')}
 const crop=document.querySelector('.crop')
-const captions=['Learning to handle trays','Mapping hand movements','Recording a demonstration']
+const stories=document.querySelectorAll('#news .news-story')
+const caption=document.querySelector('figcaption a')
+const captions=['DENSO Factory Hacks 2026','UniGraspNet · IROS 2026','DuFlow · ResFes 2026']
 let slide=0
 function move(step){
- slide=(slide+step+3)%3
- crop.style.setProperty('--slide',slide)
- document.querySelector('figcaption a').textContent=captions[slide]+' ↗'
- crop.firstChild.alt=captions[slide]
+ slide=(slide+step+stories.length)%stories.length
+ const story=stories[slide]
+ const image=story.querySelector('img')
+ crop.href=caption.href='#'+story.id
+ crop.firstElementChild.src=image.src
+ crop.firstElementChild.alt=image.alt
+ caption.textContent=(captions[slide]||story.querySelector('h3').textContent)+' ↗'
 }
 byId('prev').onclick=()=>move(-1)
 byId('next').onclick=()=>move(1)
-const viewer=byId('viewer')
-for(const link of document.querySelectorAll('.figures a'))link.onclick=e=>{
- e.preventDefault()
- viewer.querySelector('img').src=link.firstChild.src
- viewer.querySelector('img').alt=link.firstChild.alt
- viewer.showModal()
-}
-viewer.onclick=e=>{if(e.target.tagName!=='IMG')viewer.close()}
