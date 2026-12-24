@@ -49,4 +49,3 @@ figure{width:50%;margin:0;background:white;border-radius:10px;overflow:hidden;bo
 .leaders .profile-links a:last-child{width:100%;border-top:1px solid #d6dee8;padding-top:12px;margin-top:4px;color:#52637a;font-size:14px}
 @media(min-width:621px){#profiles.leaders .avatar{margin-bottom:0}}
 @media(min-width:760px){#profiles.leaders article{flex-basis:calc((100% - 20px)/2)}#profiles.leaders strong{min-height:3.1em}}
-@media(min-width:1120px){#profiles.leaders article{flex-basis:calc((100% - 40px)/3)}}

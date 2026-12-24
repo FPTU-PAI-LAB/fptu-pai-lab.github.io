@@ -1,14 +1,5 @@
 [
   {
-    "id": "anh-nhat-nguyen",
-    "group": "Lab Leaders",
-    "name": "Anh-Nhat Nguyen, D.Eng.",
-    "role": "Lecturer, FPT University",
-    "bio": "Anh-Nhat Nguyen works on computer vision and 3D image processing. His research includes detecting surface defects in industrial parts from 3D point clouds and identifying where a robot can grasp an object from a single camera image.",
-    "website": "https://www.researchgate.net/profile/Anh-Nhat-Nguyen",
-    "scholar": ""
-  },
-  {
     "id": "dinh-cuong-hoang",
     "group": "Lab Leaders",
     "name": "Dinh-Cuong Hoang, PhD",
@@ -16,6 +7,15 @@
     "bio": "Dinh-Cuong Hoang studies how robots use vision to locate and grasp objects in clutter. He earned his PhD in Computer Science at Örebro University, Sweden, and supervises undergraduate research in computer vision and robotics.",
     "website": "https://hoangcuongbk80.github.io/",
     "scholar": "https://scholar.google.com/citations?user=OBZVQ48AAAAJ&hl=en"
+  },
+  {
+    "id": "anh-nhat-nguyen",
+    "group": "Lab Leaders",
+    "name": "Anh-Nhat Nguyen, D.Eng.",
+    "role": "Lecturer, FPT University",
+    "bio": "Anh-Nhat Nguyen works on computer vision and 3D image processing. His research includes detecting surface defects in industrial parts from 3D point clouds and identifying where a robot can grasp an object from a single camera image.",
+    "website": "https://www.researchgate.net/profile/Anh-Nhat-Nguyen",
+    "scholar": ""
   },
   {
     "id": "bao-long-tran",
