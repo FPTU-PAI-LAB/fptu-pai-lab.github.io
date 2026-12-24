@@ -14,6 +14,7 @@ const clearPhoto=document.getElementById('clearPhoto')
 const photoStatus=document.getElementById('photoStatus')
 const submitProfile=document.getElementById('sendProfile')
 const attachHelp=document.getElementById('attachHelp')
+const savePortrait=document.getElementById('savePortrait')
 let photoAction='keep', png=null, revision=0
 function portrait(parent,name,src){
  const holder=add(parent,'div','')
@@ -32,10 +33,8 @@ function resetPhoto(member){
  photo.value=''
  photo.setCustomValidity('')
  photoAction='keep'
- png=null
+ resetPreview()
  submitProfile.disabled=false
- submitProfile.textContent='Continue to GitHub ↗'
- attachHelp.hidden=true
  preview.replaceChildren()
  photoStatus.textContent=''
  clearPhoto.hidden=!member?.photo
@@ -46,9 +45,16 @@ clearPhoto.onclick=()=>{
  photoAction='remove'
  photoStatus.textContent='No photo will appear on your profile.'
 }
+function resetPreview(){
+ png=null
+ attachHelp.hidden=true
+ savePortrait.removeAttribute('href')
+ submitProfile.textContent='Continue to GitHub ↗'
+}
 photo.onchange=async()=>{
  const file=photo.files[0]
  if(!file)return
+ resetPreview()
  const current=++revision
  submitProfile.disabled=true
  clearPhoto.hidden=false
@@ -71,9 +77,10 @@ photo.onchange=async()=>{
   if(current!==revision)return
   png=blob
   photoAction='replace'
-  portrait(preview,'Preview',canvas.toDataURL())
+  savePortrait.href=canvas.toDataURL()
+  portrait(preview,'Preview',savePortrait.href)
   photoStatus.textContent='Preview only. Attach the photo on GitHub to submit it.'
-  submitProfile.textContent='Copy photo & continue ↗'
+  submitProfile.textContent='Copy photo & open GitHub to attach it ↗'
   attachHelp.hidden=false
  }catch(error){
   if(current!==revision)return
@@ -142,10 +149,10 @@ function start(members){
   url.searchParams.set('body','Public profile for review\n\n```json\n'+JSON.stringify(data)+'\n```')
   if(photoAction==='replace'){
    const current=revision
-   let hint='Attach the selected portrait below this line before submitting.'
+   let hint='Photo missing: drag your photo here, wait for the upload and check Preview. Replace this instruction with the photo.'
    try{
     await navigator.clipboard.write([new ClipboardItem({'image/png':png})])
-    hint='Paste the copied portrait below this line (Ctrl+V or Cmd+V), or attach the original file before submitting.'
+    hint='Photo missing: replace this instruction with your photo (Ctrl+V or Cmd+V, or drag in a file). Check Preview before submitting.'
    }catch{/* The GitHub file picker works without clipboard permission. */}
    if(current!==revision||!dialog.open)return
    url.searchParams.set('body',url.searchParams.get('body')+'\n\n'+hint+'\n')

@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Physical AI Lab · FPT University</title><link rel="icon" href="assets/mark.svg"><link rel="stylesheet" href="style.css?v=leaders3">
-<script defer src="papers.js"></script><script defer src="people.js?v=leaders2"></script></head>
+<script defer src="papers.js"></script><script defer src="people.js?v=portrait3"></script></head>
 <body id="home"><header><a class="brand" href="#home"><img src="assets/mark.svg" alt="">PAI Lab</a>
 <button id="menu" aria-expanded="false" aria-controls="nav">Menu ☰</button>
 <nav id="nav"><a href="#home">Home</a><a href="#people">People</a><a href="#publications">Publications</a><a href="#projects">Projects</a><a href="#news">News</a><a href="#join-us">Join Us</a><a href="#contact">Contact</a></nav></header>
@@ -58,6 +58,11 @@
 <label>Research or current work<textarea required name="bio" maxlength="350"></textarea></label>
 <label>Website (optional)<input type="url" name="website" pattern="https://.+" placeholder="https://" maxlength="180"></label>
 <label>Google Scholar (optional)<input type="url" name="scholar" pattern="https://.+" placeholder="https://" maxlength="180"></label>
-<p id="attachHelp" hidden>Next, paste the copied photo below the JSON on GitHub. If prompted, allow clipboard access. You can also attach the original file there.</p>
+<div id="attachHelp" hidden>
+<strong>One more step on GitHub</strong>
+<p>Choosing a photo here only creates a preview. The button below tries to copy it. You can also <a id="savePortrait" download="portrait.png">download the cropped photo</a>.</p>
+<ol><li>In the GitHub issue description, paste the photo at the bottom (Ctrl+V or Cmd+V) or drag in portrait.png.</li>
+<li>Wait for the upload to finish. Check that your photo appears in Preview before submitting the issue for review.</li></ol>
+</div>
 <button class="button" id="sendProfile">Continue to GitHub ↗</button></form></dialog>
 </body></html>
