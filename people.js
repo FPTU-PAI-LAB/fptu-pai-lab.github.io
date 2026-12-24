@@ -87,6 +87,7 @@ function start(members){
  const tabs=document.querySelector('#tabs')
  function show(group){
   for(const tab of tabs.children)tab.setAttribute('aria-pressed',tab.textContent===group)
+  profiles.classList.toggle('leaders',group==='Lab Leaders')
   profiles.replaceChildren()
   for(const m of members.filter(person=>person.group===group)){
    const card=add(profiles,'article','')
@@ -95,14 +96,16 @@ function start(members){
    add(item,'h3',m.name)
    add(item,'strong',m.role)
    add(item,'p',m.bio)
+   const links=add(item,'div','')
+   links.className='profile-links'
    for(const key of ['website','scholar']){
     if(!m[key]?.startsWith('https://'))continue
     let label=key==='scholar'?'Google Scholar':'Website'
     if(m[key].startsWith('https://www.researchgate.net/profile/'))label='ResearchGate'
     if(m[key].startsWith('https://liu.se/en/employee/'))label='University profile'
-    add(item,'a',label+' ↗').href=m[key]
+    add(links,'a',label+' ↗').href=m[key]
    }
-   add(item,'a','Update profile').href='#update/'+m.id
+   add(links,'a','Update profile').href='#update/'+m.id
   }
   if(!profiles.children.length)add(profiles,'p','No profiles published yet.')
  }
@@ -151,6 +154,6 @@ function start(members){
  }
  route()
 }
-fetch('members.json').then(r=>r.json()).then(start).catch(()=>{
+fetch('members.json',{cache:'no-cache'}).then(r=>r.json()).then(start).catch(()=>{
  profiles.textContent='Profiles unavailable. Please open the site via HTTP and refresh.'
 })
