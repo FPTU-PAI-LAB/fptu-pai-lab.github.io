@@ -90,3 +90,14 @@ h2{font-family:Georgia,serif;font-weight:400}aside{background:#f0f5fa;padding:32
 .collab-topics p{margin:7px 0}
 .collab-topics a{display:inline-block;margin:4px 18px 0 0;font-size:15px}
 @media(max-width:760px){.collab-topics{grid-template-columns:1fr;gap:20px}}
+
+.news-story+.news-story{border-top:1px solid #d6dee8;margin-top:42px;padding-top:42px}
+.grasp-results{min-width:0}
+.grasp-results a{display:block;cursor:zoom-in}
+.grasp-results p{font-size:14px}
+.grasp-results table{width:100%;border-collapse:collapse;font-size:clamp(12px,1.5vw,16px);font-variant-numeric:tabular-nums}
+.grasp-results caption{text-align:left;font-weight:600;margin:12px 0 8px}
+.grasp-results :is(th,td){padding:10px 1%;text-align:right;border-bottom:1px solid #d6dee8}
+.grasp-results th:first-child{text-align:left}
+.grasp-results tbody tr:last-child{background:#f1f6fc;color:#154b86;font-weight:600}
+@media(max-width:880px){#unigraspnet-iros-2026 .grasp-results{order:2}}
