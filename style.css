@@ -66,11 +66,15 @@ h2{font-family:Georgia,serif;font-weight:400}aside{background:#f0f5fa;padding:32
 .students .avatar img[src$="/do-sy-quan.webp"]{object-position:center 83%}
 .leaders .avatar img[src$="/phan-xuan-tan.webp"]{object-position:center top}
 
-.award{display:grid;grid-template-columns:1.08fr 1fr;gap:clamp(24px,4vw,60px);align-items:center}
-.award img{display:block;width:100%;height:auto;border-radius:10px}
-.award time{display:inline-block;border-left:4px solid #ff783a;padding-left:10px;color:#1556b7;font-weight:600;font-size:15px}
-.award h3{font-size:clamp(26px,2.5vw,36px);line-height:1.14;text-wrap:balance}
-.award p{margin:12px 0}
-.award strong{color:#10233d}
-.award-links{display:flex;flex-wrap:wrap;gap:10px 24px;margin-top:20px}
-@media(max-width:880px){.award{grid-template-columns:1fr}}
+.news-story{display:grid;grid-template-columns:1.08fr 1fr;gap:clamp(24px,4vw,60px);align-items:center}
+.news-story img{display:block;width:100%;height:auto;border-radius:10px}
+.story-label{display:inline-block;border-left:4px solid #ff783a;padding-left:10px;color:#1556b7;font-weight:600;font-size:15px}
+.news-story h3{font-size:clamp(26px,2.5vw,36px);line-height:1.14;text-wrap:balance}
+.news-story p{margin:12px 0}
+.news-story strong{color:#10233d}
+.story-links{display:flex;flex-wrap:wrap;gap:10px 24px;margin-top:20px}
+@media(max-width:880px){.news-story{grid-template-columns:1fr}}
+
+.news-story+.news-story{margin-top:40px;padding-top:40px;border-top:1px solid #d6dee8}
+.news-story>a{display:block}
+#duflow-resfes-2026 img{border:1px solid #d6dee8}
