@@ -13,3 +13,25 @@ figure{width:50%;margin:0;background:white;border-radius:10px;overflow:hidden;bo
 @media(max-width:680px){.grid,.figures,.filters{grid-template-columns:1fr}section,.hero{padding:42px 0}h2{font-size:36px}.hero a,#tabs button{font-size:14px}.button{margin:0 8px 8px 0;padding:12px}.paper{display:block;font-size:18px}#tabs{gap:10px}figcaption{padding:9px;gap:4px}figcaption div{flex-shrink:0}figcaption button{width:30px;height:30px;font-size:17px}h1{font-size:clamp(43px,13vw,62px)}aside{padding:20px}}
 
 .crop img{width:370%;top:-61%;left:calc(-256% + var(--slide,0) * 118.5%)}
+
+#people{padding-top:42px}#people h2{margin:6px 0 20px}
+#profiles article{display:flex;gap:26px;align-items:flex-start}
+#profiles h3{margin-top:0}#profiles article>div{min-width:0}
+.avatar{display:grid;place-items:center;flex:none;width:120px;aspect-ratio:1;border-radius:50%;overflow:hidden;background:#dbe8fa;color:#194b8a;font-size:32px;font-weight:600}
+.avatar img{width:100%;height:100%;object-fit:cover;min-height:0}
+#portrait{margin:0 0 14px;border:1px solid #cad7e5;border-radius:8px;min-width:0;font-size:14px}
+#portrait legend{font-weight:600}#portrait input{border:none;padding:6px 0}
+#portrait .avatar{width:82px;margin:6px auto}#clearPhoto{color:#a53722;padding:6px 0}
+#photoStatus{margin:4px 0;color:#154b86}#photo:invalid{outline:2px solid #b64332}
+#attachHelp{font-size:14px}#member{max-height:92dvh}
+@media(max-width:620px){#profiles article{display:block;padding:20px}#profiles .avatar{width:86px;margin-bottom:16px}#member{padding:18px}}
+
+#videos{margin-top:52px}
+#videos h3{font:normal clamp(32px,3vw,42px)/1.1 Georgia,serif}
+.video-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}
+.video-grid article{display:flex;flex-direction:column;align-items:start}
+.video-grid iframe{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:10px;background:#091d35}
+.video-grid h4{font-size:23px;margin:16px 0 0;letter-spacing:-.03em}
+.video-grid p{flex:1;margin:6px 0 12px}
+.video-grid a{padding:4px 0}
+@media(max-width:760px){.video-grid{grid-template-columns:1fr}}

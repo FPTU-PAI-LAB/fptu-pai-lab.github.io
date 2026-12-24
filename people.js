@@ -8,13 +8,90 @@ function add(parent,tag,value){
  parent.append(element)
  return element
 }
+const photo=document.getElementById('photo')
+const preview=document.getElementById('photoPreview')
+const clearPhoto=document.getElementById('clearPhoto')
+const photoStatus=document.getElementById('photoStatus')
+const submitProfile=document.getElementById('sendProfile')
+const attachHelp=document.getElementById('attachHelp')
+let photoAction='keep', png=null, revision=0
+function portrait(parent,name,src){
+ const holder=add(parent,'div','')
+ holder.className='avatar'
+ const fallback=()=>{
+  holder.textContent=name.split(',')[0].trim().split(/\s+/).slice(0,2).map(word=>word[0]).join('').toUpperCase()
+ }
+ if(!src){fallback();return}
+ const img=add(holder,'img','')
+ img.alt=name
+ img.onerror=fallback
+ img.src=src
+}
+function resetPhoto(member){
+ revision++
+ photo.value=''
+ photo.setCustomValidity('')
+ photoAction='keep'
+ png=null
+ submitProfile.disabled=false
+ submitProfile.textContent='Continue to GitHub ↗'
+ attachHelp.hidden=true
+ preview.replaceChildren()
+ photoStatus.textContent=''
+ clearPhoto.hidden=!member?.photo
+ if(member?.photo)portrait(preview,member.name,member.photo)
+}
+clearPhoto.onclick=()=>{
+ resetPhoto()
+ photoAction='remove'
+ photoStatus.textContent='No photo will appear on your profile.'
+}
+photo.onchange=async()=>{
+ const file=photo.files[0]
+ if(!file)return
+ const current=++revision
+ submitProfile.disabled=true
+ clearPhoto.hidden=false
+ preview.replaceChildren()
+ photo.setCustomValidity('')
+ photoStatus.textContent='Preparing preview…'
+ try{
+  if(!['image/png','image/jpeg','image/webp'].includes(file.type)||file.size>5*1024*1024)
+   throw Error('Choose a JPG, PNG or WebP file up to 5 MB.')
+  const image=await createImageBitmap(file).catch(()=>null)
+  if(!image)throw Error('Cannot read this photo. Choose another file.')
+  const canvas=document.createElement('canvas')
+  const size=Math.min(image.width,image.height,512)
+  canvas.width=canvas.height=size
+  const side=Math.min(image.width,image.height)
+  canvas.getContext('2d').drawImage(image,(image.width-side)/2,(image.height-side)/2,side,side,0,0,size,size)
+  image.close()
+  const blob=await new Promise(resolve=>canvas.toBlob(resolve,'image/png'))
+  if(!blob)throw Error('Cannot prepare this photo.')
+  if(current!==revision)return
+  png=blob
+  photoAction='replace'
+  portrait(preview,'Preview',canvas.toDataURL())
+  photoStatus.textContent='Preview only. Attach the photo on GitHub to submit it.'
+  submitProfile.textContent='Copy photo & continue ↗'
+  attachHelp.hidden=false
+ }catch(error){
+  if(current!==revision)return
+  photo.setCustomValidity(error.message)
+  photoStatus.textContent=error.message
+ }finally{
+  if(current===revision)submitProfile.disabled=false
+ }
+}
 function start(members){
  const tabs=document.querySelector('#tabs')
  function show(group){
   for(const tab of tabs.children)tab.setAttribute('aria-pressed',tab.textContent===group)
   profiles.replaceChildren()
   for(const m of members.filter(person=>person.group===group)){
-   const item=add(profiles,'article','')
+   const card=add(profiles,'article','')
+   portrait(card,m.name,m.photo)
+   const item=add(card,'div','')
    add(item,'h3',m.name)
    add(item,'strong',m.role)
    add(item,'p',m.bio)
@@ -35,6 +112,7 @@ function start(members){
   const [,id]=location.hash.split('/')
   if(location.hash.split('/')[0]!=='#update'){dialog.close();return}
   const member=members.find(m=>m.id===id)
+  resetPhoto(member)
   choose.value=member?.id||''
   for(const key of fields)form.elements[key].value=member?.[key]||(key==='group'?groups[2]:'')
   if(!dialog.open)dialog.showModal()
@@ -43,9 +121,10 @@ function start(members){
  window.addEventListener('hashchange',route)
  document.querySelector('#close').onclick=()=>dialog.close()
  dialog.onclose=()=>{if(location.hash.startsWith('#update'))location.hash='people'}
- form.onsubmit=e=>{
+ form.onsubmit=async e=>{
   e.preventDefault()
-  const data={id:choose.value}
+  if(submitProfile.disabled)return
+  const data={id:choose.value,photoAction}
   for(const key of fields){
    const field=form.elements[key]
    data[key]=field.value.trim()
@@ -54,6 +133,16 @@ function start(members){
   const url=new URL('https://github.com/FPTU-PAI-LAB/fptu-pai-lab.github.io/issues/new')
   url.searchParams.set('title','Profile request · '+data.name)
   url.searchParams.set('body','Public profile for review\n\n```json\n'+JSON.stringify(data)+'\n```')
+  if(photoAction==='replace'){
+   const current=revision
+   let hint='Attach the selected portrait below this line before submitting.'
+   try{
+    await navigator.clipboard.write([new ClipboardItem({'image/png':png})])
+    hint='Paste the copied portrait below this line (Ctrl+V or Cmd+V), or attach the original file before submitting.'
+   }catch{/* The GitHub file picker works without clipboard permission. */}
+   if(current!==revision||!dialog.open)return
+   url.searchParams.set('body',url.searchParams.get('body')+'\n\n'+hint+'\n')
+  }
   location.assign(url)
  }
  route()

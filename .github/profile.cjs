@@ -13,12 +13,21 @@ for(const [key,max] of Object.entries({name:70,role:100,bio:350,website:180,scho
 }
 if(!['Lab Leaders','Researchers','Current Students','Alumni'].includes(data.group))throw Error('Invalid group')
 person.group=data.group
+const action=data.photoAction??'keep'
+if(!['keep','remove','replace'].includes(action))throw Error('Invalid photo action')
+const attachment=(process.env.PHOTO||'').trim()
+if(action==='replace'){
+ if(!/^https:\/\/github\.com\/user-attachments\/assets\/[a-f0-9]{8}-(?:[a-f0-9]{4}-){3}[a-f0-9]{12}$/i.test(attachment))
+  throw Error('Provide the GitHub image attachment URL from the issue in the photo field.')
+ person.photo=attachment
+}else if(attachment)throw Error('Unexpected photo URL')
 if(data.id===''){
  if(members.some(m=>m.name.toLowerCase()===person.name.toLowerCase()))throw Error('Name already exists. Check for duplicates.')
  members.push({id:randomUUID(),...person})
 }else{
  const i=members.findIndex(m=>m.id===data.id)
  if(i<0)throw Error('Unknown profile')
+ if(action==='keep'&&members[i].photo)person.photo=members[i].photo
  members[i]={id:data.id,...person}
 }
 fs.writeFileSync('members.json',JSON.stringify(members,null,2)+'\n')

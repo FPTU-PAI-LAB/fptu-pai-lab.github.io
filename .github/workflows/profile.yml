@@ -6,6 +6,10 @@ on:
         description: Paste the verified JSON object from a profile request
         required: true
         type: string
+      photo:
+        description: For a new photo, paste the verified GitHub attachment URL from the issue
+        required: false
+        type: string
 permissions:
   contents: write
 jobs:
@@ -16,6 +20,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Validate profile
         env:
+          PHOTO: ${{ inputs.photo }}
           PROFILE: ${{ inputs.profile }}
         run: node .github/profile.cjs
       - name: Prepare review branch
