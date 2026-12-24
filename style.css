@@ -63,3 +63,5 @@ figure{width:50%;margin:0;background:white;border-radius:10px;overflow:hidden;bo
 .students .avatar img[src$="/nguyen-hai-dang.webp"],
 .students .avatar img[src$="/nguyen-binh-thanh.webp"]{object-position:center}
 .students .avatar img[src$="/tran-minh-dung.webp"]{object-position:center top}
+.students .avatar img[src$="/do-sy-quan.webp"]{object-position:center 83%}
+.leaders .avatar img[src$="/phan-xuan-tan.webp"]{object-position:center top}

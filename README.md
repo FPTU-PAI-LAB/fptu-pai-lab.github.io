@@ -10,7 +10,7 @@ Official website of FPTU Physical AI Lab (PAI Lab), FPT University, Vietnam.
 
 ## Quản lý thành viên
 
-Trang chỉ hiển thị thông tin. Chủ website chỉnh trực tiếp members.json và đặt ảnh công khai trong assets/portraits. Ví dụ trường "photo" có giá trị "assets/portraits/dinh-cuong-hoang.jpg". Nếu bỏ trường này, trang sẽ hiển thị chữ cái đầu. Thứ tự trong mỗi nhóm theo thứ tự của members.json.
+Trang chỉ hiển thị thông tin. Chủ website chỉnh trực tiếp members.json và đặt ảnh công khai trong assets/portraits. Ví dụ trường "photo" có giá trị "assets/portraits/dinh-cuong-hoang.jpg". Danh bạ gồm Lab Leaders và Students. Chỉ thêm sinh viên khi có ảnh chân dung. Thứ tự trong mỗi nhóm theo thứ tự của members.json.
 
 Kiểm tra trang qua Live Server trước khi đẩy lên main. Chỉ cấp quyền ghi kho mã cho chủ website. Không đưa hồ sơ cá nhân, giấy tờ hoặc CV gốc vào repo.
 

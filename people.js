@@ -1,4 +1,4 @@
-const groups=['Lab Leaders','Researchers','Current Students','Alumni']
+const groups=['Lab Leaders','Students']
 const profiles=document.querySelector('#profiles')
 function add(parent,tag,value){
  const element=document.createElement(tag)
@@ -15,15 +15,19 @@ function portrait(parent,name,src){
  if(!src){fallback();return}
  const img=add(holder,'img','')
  img.alt=name
- img.onerror=fallback
+ img.onerror=()=>{
+  if(parent.closest('.students'))parent.remove()
+  else fallback()
+ }
  img.src=src
 }
-function start(members){
+function start(directory){
+ const members=directory.filter(m=>m.group!=='Students'||m.photo?.trim())
  const tabs=document.querySelector('#tabs')
  function show(group){
   for(const tab of tabs.children)tab.setAttribute('aria-pressed',tab.textContent===group)
   profiles.classList.toggle('leaders',group==='Lab Leaders')
-  const students=group==='Current Students'
+  const students=group==='Students'
   profiles.classList.toggle('students',students)
   profiles.replaceChildren()
   if(students&&members.some(m=>m.group===group)){
