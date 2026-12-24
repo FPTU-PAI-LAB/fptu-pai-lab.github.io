@@ -7,9 +7,9 @@ button{font:inherit}button{cursor:pointer;border:0;background:none;color:inherit
 #tabs{display:flex;gap:16px;flex-wrap:wrap}#tabs button{padding:6px 0;border-bottom:3px solid transparent}#tabs [aria-pressed=true]{border-color:#ff783a;font-weight:600}#profiles article{background:#f1f6fc;padding:24px 30px;margin:20px 0;border-radius:9px}#profiles a{display:inline-block;margin-right:20px}#profiles p{overflow-wrap:anywhere}dialog{width:min(500px,95%);border:none;color:inherit;border-radius:14px;padding:28px}dialog::backdrop{background:#06162ac9}
 header a{color:#122846}nav{gap:clamp(15px,2.2vw,34px)}#menu{display:none}.intro{background:#f0f5fa}.hero{gap:4%;padding:56px 0}.hero>div{width:46%}.hero small:before{content:"";display:inline-block;width:32px;height:3px;background:#ff702e;vertical-align:middle;margin-right:11px}h1{font:normal clamp(52px,5.6vw,82px)/1.01 Georgia,serif;letter-spacing:-.053em}.hero p{font:italic clamp(19px,1.7vw,25px)/1.4 Georgia,serif;color:#375370;max-width:405px;margin-bottom:32px}
 figure{width:50%;margin:0;background:white;border-radius:10px;overflow:hidden;box-shadow:0 6px 24px #1b355914}.crop{display:block;position:relative;aspect-ratio:1.67;overflow:hidden}.crop img{position:absolute;width:361%;top:-59%;left:calc(-249% + var(--slide,0) * 115.4%)}figcaption{padding:10px 20px;display:flex;align-items:center;justify-content:space-between}figcaption a{color:#10233d}figcaption button{font-size:21px;background:#eff4fa;border-radius:50%;width:36px;height:36px}figcaption button:hover{background:#ffae74}
-#news{padding:36px 0;display:flex;gap:48px;align-items:baseline}.news{display:flex;gap:22px;align-items:baseline}.news strong{color:#52637a;white-space:nowrap}h2{font-family:Georgia,serif;font-weight:400}aside{background:#f0f5fa;padding:32px;margin-top:42px}
+h2{font-family:Georgia,serif;font-weight:400}aside{background:#f0f5fa;padding:32px;margin-top:42px}
 .paper{padding:24px 0}.paper p{margin:6px 0}.paper a{color:inherit;line-height:1.35}.paper a:hover{color:#1556b7}#viewer{width:96%;padding:6px}#viewer img{width:100%;display:block}#viewer button{display:block;margin-left:auto;font-size:28px}#profiles article{overflow-wrap:anywhere}
-@media(max-width:1000px){header{height:auto;padding:16px 0;flex-wrap:wrap}#menu{display:block;font-weight:600}nav{display:none;width:100%;padding:16px 0}nav.open{display:grid;grid-template-columns:1fr 1fr}.hero{flex-direction:column;gap:32px;align-items:start}.hero>div,figure{width:100%}figure{max-width:640px}#news,.news{display:grid;gap:8px}}
+@media(max-width:1000px){header{height:auto;padding:16px 0;flex-wrap:wrap}#menu{display:block;font-weight:600}nav{display:none;width:100%;padding:16px 0}nav.open{display:grid;grid-template-columns:1fr 1fr}.hero{flex-direction:column;gap:32px;align-items:start}.hero>div,figure{width:100%}figure{max-width:640px}}
 @media(max-width:680px){.figures{grid-template-columns:1fr}section,.hero{padding:42px 0}h2{font-size:36px}.hero a,#tabs button{font-size:14px}.button{margin:0 8px 8px 0;padding:12px}.paper{display:block;font-size:18px}#tabs{gap:10px}figcaption{padding:9px;gap:4px}figcaption div{flex-shrink:0}figcaption button{width:30px;height:30px;font-size:17px}h1{font-size:clamp(43px,13vw,62px)}aside{padding:20px}}
 
 .crop img{width:370%;top:-61%;left:calc(-256% + var(--slide,0) * 118.5%)}
@@ -65,3 +65,12 @@ figure{width:50%;margin:0;background:white;border-radius:10px;overflow:hidden;bo
 .students .avatar img[src$="/tran-minh-dung.webp"]{object-position:center top}
 .students .avatar img[src$="/do-sy-quan.webp"]{object-position:center 83%}
 .leaders .avatar img[src$="/phan-xuan-tan.webp"]{object-position:center top}
+
+.award{display:grid;grid-template-columns:1.08fr 1fr;gap:clamp(24px,4vw,60px);align-items:center}
+.award img{display:block;width:100%;height:auto;border-radius:10px}
+.award time{display:inline-block;border-left:4px solid #ff783a;padding-left:10px;color:#1556b7;font-weight:600;font-size:15px}
+.award h3{font-size:clamp(26px,2.5vw,36px);line-height:1.14;text-wrap:balance}
+.award p{margin:12px 0}
+.award strong{color:#10233d}
+.award-links{display:flex;flex-wrap:wrap;gap:10px 24px;margin-top:20px}
+@media(max-width:880px){.award{grid-template-columns:1fr}}
